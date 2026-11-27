@@ -1,0 +1,4 @@
+Experiment_ID,Date,Change,Model,Feature_set,Train_test_split,MAE,MSE,RMSE,R2,Interpretation,Decision
+E1,[date],Baseline,LinearRegression,[describe],[chronological],[actual],[actual],[actual],[actual],[interpret],[decision]
+E2,[date],Alternative model,RandomForestRegressor 100 trees,[describe],[same chronological],[actual],[actual],[actual],[actual],[interpret],[decision]
+E3,[date],Parameter or feature change,RandomForestRegressor 200 trees depth 12,[describe],[same chronological],[actual],[actual],[actual],[actual],[interpret],[decision]

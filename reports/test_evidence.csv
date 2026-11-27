@@ -1,0 +1,5 @@
+Test_ID,Input/condition,Expected result,Observed result,Pass/Fail,Fix/evidence
+T1,Missing required column,Clear validation error,[run test],[fill],[record]
+T2,Empty dataset,Clear validation error,[run test],[fill],[record]
+T3,top_n=0,Clear validation error,[run test],[fill],[record]
+T4,Insufficient history,Clear error before modelling,[run test],[fill],[record]

@@ -1,0 +1,9 @@
+Column,Meaning,Data type,Example,Missing count,Use in project
+InvoiceNo,Invoice identifier,text,[inspect],[calculate],cleaning only
+StockCode,Product identifier,text,[inspect],[calculate],categorical feature
+Description,Product description,text,[inspect],[calculate],audit/context
+Quantity,Transaction quantity,numeric,[inspect],[calculate],aggregated target
+InvoiceDate,Transaction timestamp,datetime,[inspect],[calculate],date and time features
+UnitPrice,Unit price,numeric,[inspect],[calculate],cleaning/audit
+CustomerID,Customer identifier,numeric/text,[do not expose],[calculate],not used as model feature
+Country,Country label,text,[inspect],[calculate],audit/context
